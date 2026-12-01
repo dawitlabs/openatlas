@@ -1,0 +1,336 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "frontend",
+      "children": [
+        "ui",
+        "css",
+        "animation",
+        "forms",
+        "visualization"
+      ]
+    },
+    {
+      "id": "backend",
+      "children": [
+        "http",
+        "rest",
+        "graphql",
+        "rpc",
+        "middleware"
+      ]
+    },
+    {
+      "id": "authentication",
+      "children": [
+        "oauth",
+        "sso",
+        "mfa",
+        "authorization"
+      ]
+    },
+    {
+      "id": "databases",
+      "children": [
+        "relational",
+        "document",
+        "graph",
+        "vector",
+        "key-value",
+        "time-series"
+      ]
+    },
+    {
+      "id": "ai",
+      "children": [
+        "llm",
+        "agents",
+        "rag",
+        "inference",
+        "embeddings",
+        "vision"
+      ]
+    },
+    {
+      "id": "machine-learning",
+      "children": [
+        "training",
+        "optimization",
+        "reinforcement-learning"
+      ]
+    },
+    {
+      "id": "systems",
+      "children": [
+        "kernels",
+        "allocators",
+        "filesystems"
+      ]
+    },
+    {
+      "id": "networking",
+      "children": [
+        "dns",
+        "tcp",
+        "proxy",
+        "vpn",
+        "packet-analysis"
+      ]
+    },
+    {
+      "id": "distributed-systems",
+      "children": [
+        "consensus",
+        "replication",
+        "messaging"
+      ]
+    },
+    {
+      "id": "devops",
+      "children": [
+        "ci",
+        "containers",
+        "orchestration",
+        "iac"
+      ]
+    },
+    {
+      "id": "observability",
+      "children": [
+        "logs",
+        "metrics",
+        "tracing",
+        "profiling"
+      ]
+    },
+    {
+      "id": "security",
+      "children": [
+        "cryptography",
+        "scanning",
+        "auditing"
+      ]
+    },
+    {
+      "id": "developer-tools",
+      "children": [
+        "editors",
+        "shells",
+        "debuggers",
+        "linters"
+      ]
+    },
+    {
+      "id": "languages",
+      "children": [
+        "compilers",
+        "interpreters",
+        "runtimes"
+      ]
+    },
+    {
+      "id": "mobile",
+      "children": [
+        "ios",
+        "android",
+        "cross-platform"
+      ]
+    },
+    {
+      "id": "desktop",
+      "children": [
+        "gui",
+        "window-managers"
+      ]
+    },
+    {
+      "id": "testing",
+      "children": [
+        "unit",
+        "integration",
+        "e2e",
+        "fuzzing",
+        "load"
+      ]
+    },
+    {
+      "id": "data-engineering",
+      "children": [
+        "etl",
+        "streaming",
+        "warehouses"
+      ]
+    },
+    {
+      "id": "analytics",
+      "children": [
+        "bi",
+        "dashboards"
+      ]
+    },
+    {
+      "id": "multimedia",
+      "children": [
+        "video",
+        "audio",
+        "image",
+        "encoding"
+      ]
+    },
+    {
+      "id": "games",
+      "children": [
+        "engines",
+        "physics",
+        "shaders"
+      ]
+    },
+    {
+      "id": "payments",
+      "children": [
+        "billing",
+        "invoicing",
+        "gateways"
+      ]
+    },
+    {
+      "id": "communication",
+      "children": [
+        "email",
+        "chat",
+        "notifications",
+        "video-calls"
+      ]
+    },
+    {
+      "id": "search",
+      "children": [
+        "full-text",
+        "semantic",
+        "indexing"
+      ]
+    },
+    {
+      "id": "storage",
+      "children": [
+        "object-storage",
+        "backup",
+        "compression"
+      ]
+    },
+    {
+      "id": "business",
+      "children": [
+        "crm",
+        "erp",
+        "hr"
+      ]
+    },
+    {
+      "id": "ecommerce",
+      "children": [
+        "storefront",
+        "inventory",
+        "marketplace"
+      ]
+    },
+    {
+      "id": "content",
+      "children": [
+        "cms",
+        "blogs",
+        "documentation"
+      ]
+    },
+    {
+      "id": "automation",
+      "children": [
+        "workflow",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "science",
+      "children": [
+        "math",
+        "statistics",
+        "simulation"
+      ]
+    },
+    {
+      "id": "embedded",
+      "children": [
+        "firmware",
+        "iot",
+        "robotics"
+      ]
+    },
+    {
+      "id": "geospatial",
+      "children": [
+        "maps",
+        "gis"
+      ]
+    },
+    {
+      "id": "blockchain",
+      "children": [
+        "contracts",
+        "wallets"
+      ]
+    },
+    {
+      "id": "education",
+      "children": [
+        "courses",
+        "exercises"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "children": [
+        "screen-readers",
+        "assistive-tech"
+      ]
+    },
+    {
+      "id": "privacy",
+      "children": [
+        "anonymization",
+        "tracking-prevention"
+      ]
+    },
+    {
+      "id": "productivity",
+      "children": [
+        "notes",
+        "calendar",
+        "documents"
+      ]
+    },
+    {
+      "id": "design",
+      "children": [
+        "typography",
+        "graphics",
+        "prototyping"
+      ]
+    },
+    {
+      "id": "hardware",
+      "children": [
+        "fpga",
+        "cpu",
+        "eda"
+      ]
+    },
+    {
+      "id": "health",
+      "children": [
+        "clinical-software",
+        "health-data"
+      ]
+    }
+  ]
+}
